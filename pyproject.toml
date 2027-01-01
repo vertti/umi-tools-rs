@@ -12,3 +12,7 @@ test = [
 bench = [
     "umi_tools @ git+https://github.com/CGATOxford/UMI-tools@79d8b818676c1e7fb6c5a620e4cb24b372d03eea",
 ]
+
+[tool.uv]
+# Ignore releases less than 7 days old when resolving, in case one is compromised.
+exclude-newer = "7 days"
